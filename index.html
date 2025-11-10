@@ -1,0 +1,91 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerConnect | Join Our Team</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <h1 class="logo">CareerConnect</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#jobs">Jobs</a></li>
+          <li><a href="#apply">Apply</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="text">
+        <h2>Build Your Future With Us</h2>
+        <p>
+          At CareerConnect, we value creativity, dedication, and innovation. Join a
+          passionate team where your ideas matter and your growth is our mission.
+        </p>
+        <a href="#jobs" class="btn primary">Explore Open Roles</a>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="about" class="container about-section">
+    <h2>About Our Company</h2>
+    <p>
+      We’re a fast-growing tech company specializing in digital solutions for
+      businesses worldwide. Our team believes in work-life balance, continuous learning,
+      and creating impactful technology that makes people’s lives easier.
+    </p>
+  </section>
+
+  <section id="jobs" class="container jobs-section">
+    <h2>Open Positions</h2>
+    <div class="jobs-grid">
+    
+    </div>
+  </section>
+
+  <section id="apply" class="apply-section">
+    <div class="container">
+      <h2>Apply Now</h2>
+      <form id="applyForm" class="apply-form">
+        <div class="form-row">
+          <label>Full Name</label>
+          <input type="text" id="name" required placeholder="Enter your full name" />
+        </div>
+        <div class="form-row">
+          <label>Email</label>
+          <input type="email" id="email" required placeholder="Enter your email" />
+        </div>
+        <div class="form-row">
+          <label>Position</label>
+          <select id="position" required></select>
+        </div>
+        <div class="form-row">
+          <label>Portfolio / GitHub (optional)</label>
+          <input type="url" id="portfolio" placeholder="https://yourportfolio.com" />
+        </div>
+        <div class="form-row">
+          <label>Short Message</label>
+          <textarea id="message" maxlength="400" placeholder="Why do you want to join?"></textarea>
+        </div>
+        <button type="submit" class="btn primary">Submit Application</button>
+        <p id="formMsg" class="form-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> CareerConnect. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
